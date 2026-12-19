@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 18</title>
+</head>
+<body>
+    <header style="background-color:navy; color:white; text-align:center; padding:20px;">
+    <h1>ABC College Admission 2026</h1>
+</header>
+
+<main>
+    <h2>Courses and Fees</h2>
+    <center><table border="1" cellpadding="10" cellspacing="0" >
+        <caption>Available Courses</caption>
+        <tr style="background-color: lightgray;">
+            <th>Course</th>
+            <th>Seats</th>
+            <th>Fees</th>
+        </tr>
+        <tr>
+            <td>B.Tech CSE</td>
+            <td>120</td>
+            <td>₹90,000</td>
+        </tr>
+        <tr>
+            <td>BCA</td>
+            <td>60</td>
+            <td>₹45,000</td>
+        </tr>
+    </table></center>
+    <br>
+    <form action="submit.php" method="POST">
+        <fieldset>
+            <legend>Application Form</legend>
+            <label>Name:</label><br>
+            <input type="text" name="name" required>
+            <br>
+            <br>
+            <label>Email:</label><br>
+            <input type="email" name="email" required>
+            <br>
+            <br>
+            <label>Course:</label><br>
+            <select name="course">
+                <option>B.Tech CSE</option>
+                <option>BCA</option>
+            </select>
+            <br>
+            <br>
+            <label>Statement:</label><br>
+            <textarea name="statement" rows="5" cols="50"></textarea>
+            <br>
+            <br>
+            <button type="submit">Apply</button>
+        </fieldset>
+    </form>
+</main>
+<footer style="background-color:navy; color:white; text-align:center; padding:10px;">
+    © 2026 ABC College
+</footer>
+
+</body>
+</html>
